@@ -1,97 +1,41 @@
-# 👋 Hi there, I'm Kumail Mujtaba (@MujKumail)
-🚀 Machine Learning • Data Science • AI • End-to-End Development
+# Kumail Mujtaba
 
-Welcome to my GitHub!
-I’m a Computer Science (Data Science) undergraduate who loves turning data into insights and models into real-world applications. I enjoy building end-to-end systems — from data preprocessing and ML models to deploying them in web apps.
+**AI/ML Engineer** working on LLM evaluation, RAG systems and AI agents.
+B.Tech in Computer Science (Data Science & AI), Integral University, 2026. Based in Lucknow, India.
 
-## 🔭 About Me
-- 👨‍🎓 I’m currently pursuing B.Tech in Computer Science with a specialization in Data Science from Integral University, Lucknow.
-- 👀 I’m interested in Machine Learning, Artificial Intelligence, Data Science.
- 
-## 🌱 Currently Learning & Exploring
-  ### 📊 Machine Learning & Data Science
-  
-     - Supervised & Unsupervised Learning  
-     - Feature Engineering & Model Evaluation  
-     - NLP Basics & Recommendation Systems  
-     - Model Optimization & Overfitting Control  
-  
-  ### 🤖 AI & Advanced Topics
-  
-    - Deep Learning (Neural Networks, TensorFlow)
-    - Generative AI & RAG-based systems
-    - Agentic AI concepts (LangGraph)
-    - Real-world ML pipelines
-                        
-  ### 🌐 Development (for ML Deployment)
-  
-    - Backend APIs with Node.js & Express
-    - ML model integration with web apps
-    - REST APIs for ML inference
-    - MongoDB for data storage
+## What I work on
 
-## 🚀 Deployment Fundamentals
-- Basics of deploying ML models and backend services
-- Understanding model serving and API-based inference
-- Intro to deployment workflows and environments
+- **LLM post-training and evaluation:** RLHF, RLVR and SFT pipelines, RL task and rubric design, LLM-as-a-judge grading, agent trajectory analysis
+- **Agent benchmarking:** long-horizon software engineering tasks with hidden-test validation, run in Docker sandboxes
+- **GenAI applications:** RAG pipelines, LangGraph agents, MCP tool servers
+- **Classical ML and data science:** NLP, recommender systems, model evaluation, data analysis
 
----
+## Experience
 
-## 💞️ Collaboration
-I’m open to collaborating on meaningful projects that solve real-world problems.
+**Software Engineer, Ethara AI** (May 2026 – Present)
+Building evaluation harnesses and reinforcement-learning task bundles for frontier LLM post-training, including agent benchmark tasks drawn from real-world GitHub repositories.
 
----
+## Featured projects
 
-## 📫 Connect With Me
-- 📧 **Email:** [110syedkumail@gmail.com](mailto:110syedkumail@gmail.com)  
-- 💼 **LinkedIn:** [Kumail Mujtaba](https://www.linkedin.com/in/kumailmujtaba/)  
-- 🧑‍💻 **GitHub:** [@MujKumail](https://github.com/MujKumail)
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Multi-Utility RAG Chatbot](https://github.com/MujKumail/Multi-Utility-Chatbot) | PDF question answering with page-level citations, persistent multi-thread chat and 15+ tools served over MCP | LangGraph, FAISS, Hugging Face, Groq, SQLite, Streamlit |
+| [AI Blog Writing Agent](https://github.com/MujKumail/blog-writing-agent) | Agent that routes a topic, researches it on the web, outlines and drafts a post | LangGraph, LangChain, Groq, Tavily, Streamlit |
+| Assign Match (private for now) | Grades handwritten assignments and detects plagiarism using OCR, a TF-IDF/LSA/BERT similarity pipeline and RAG-based scoring | Django, React, PostgreSQL, Tesseract, Ollama, Celery, Redis, Docker |
+| [SpamShield AI](https://github.com/MujKumail/spamshield-ai) | Spam classifier with 97% accuracy | TF-IDF, Naive Bayes, NLTK, Streamlit |
+| [Movie Recommender](https://github.com/MujKumail/movie-recommender) | Content-based recommendations over TMDB metadata ([demo](https://movie-recommender-g2oe.onrender.com/)) | scikit-learn, Pandas, Streamlit |
+| [WhatsApp Chat Analyzer](https://github.com/MujKumail/whatsapp-chat-analyzer) | Activity, word and sentiment analysis of exported chats ([demo](https://whatsapp-chat-analyzer-6bjs.onrender.com/)) | Pandas, Matplotlib, Seaborn, Streamlit |
 
----
+## Tech stack
 
-## ✨ Fun Fact
-Fascinated by the blend of **AI + Creativity**
+- **Languages:** Python, Java, JavaScript
+- **ML and data:** PyTorch, TensorFlow, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
+- **GenAI:** LangChain, LangGraph, LangSmith, Hugging Face, RAG, MCP, OpenAI and Gemini APIs
+- **Vector stores:** FAISS, ChromaDB, Pinecone
+- **Backend and infra:** FastAPI, Docker, PostgreSQL, MongoDB, MySQL, Pytest
+- **Web:** Node.js, Express, HTML, CSS, Tailwind
 
----
+## Contact
 
-## 🛠️ Technologies & Tools
-
-### 👨‍💻 Languages
-- Python
-- Java
-- JavaScript
-- C
-
-### 📊 ML & Data Science
-- Scikit-learn
-- TensorFlow
-- Pandas
-- NumPy
-- Matplotlib
-
-### 🌐 Web Development
-**Frontend**
-- HTML5
-- CSS3
-- Tailwind CSS
-- React.js
-
-**Backend**
-- Node.js
-- Express.js
-
-### 🗄️ Databases
-- MongoDB
-- SQL
-
-### ⚙️ Tools
-- Git
-- GitHub
-- VS Code
-- Jupyter Notebook
-- Google Colab
-
----
-
-> “Consistency is more important than motivation.” — Let’s build and grow together 🚀
-
+- Email: 110syedkumail@gmail.com
+- LinkedIn: [linkedin.com/in/kumailmujtaba](https://www.linkedin.com/in/kumailmujtaba)
